@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-06",
+ "diffusion": {
+  "delai_secondes": 186,
+  "depose_le": "2026-12-06T09:28:06.297000+00:00",
+  "empreinte_miroir": "83e6478ad8bfc03b11f3d620e34ee5ac3c1f3f95",
+  "genere_le": "2026-12-06T10:25:00",
+  "mesure": true
+ },
+ "domaines": {
+  "ahbretagne.mssante.fr": [
+   157,
+   0,
+   2
+  ],
+  "ahnac.mssante.fr": [
+   636,
+   1,
+   0
+  ],
+  "aura.mssante.fr": [
+   63716,
+   4,
+   4
+  ],
+  "centre-sarthe.mssante.fr": [
+   4,
+   4,
+   0
+  ],
+  "cgm.mssante.fr": [
+   13096,
+   0,
+   2
+  ],
+  "ch-beauvais.mssante.fr": [
+   833,
+   1,
+   3
+  ],
+  "ch-boulogne.mssante.fr": [
+   466,
+   1,
+   0
+  ],
+  "ch-chalonsenchampagne.mssante.fr": [
+   252,
+   1,
+   0
+  ],
+  "ch-cholet.mssante.fr": [
+   589,
+   1,
+   0
+  ],
+  "ch-ouestguyane.mssante.fr": [
+   220,
+   1,
+   0
+  ],
+  "ch-saintnazaire.mssante.fr": [
+   615,
+   0,
+   1
+  ],
+  "ch-stbrieuc.mssante.fr": [
+   453,
+   0,
+   88
+  ],
+  "ch-stlo.mssante.fr": [
+   559,
+   2,
+   0
+  ],
+  "ch-troyes.mssante.fr": [
+   618,
+   3,
+   2
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5189,
+   13,
+   19
+  ],
+  "chru-nancy.mssante.fr": [
+   1996,
+   0,
+   1
+  ],
+  "chsjsl.aura.mssante.fr": [
+   474,
+   0,
+   1
+  ],
+  "chu-amiens.mssante.fr": [
+   1562,
+   2,
+   1
+  ],
+  "chu-besancon.mssante.fr": [
+   1197,
+   0,
+   1
+  ],
+  "chu-brest.mssante.fr": [
+   1257,
+   1,
+   1
+  ],
+  "chu-limoges.mssante.fr": [
+   2240,
+   1,
+   0
+  ],
+  "chu-lyon.aura.mssante.fr": [
+   6804,
+   0,
+   1
+  ],
+  "chu-martinique.mssante.fr": [
+   884,
+   0,
+   1
+  ],
+  "chu-nantes.mssante.fr": [
+   3862,
+   0,
+   1
+  ],
+  "chu-reims.mssante.fr": [
+   2137,
+   1,
+   1
+  ],
+  "chu-rouen.mssante.fr": [
+   1621,
+   1,
+   1
+  ],
+  "chu-toulouse.mssante.fr": [
+   8582,
+   4,
+   1
+  ],
+  "chu-tours.mssante.fr": [
+   1562,
+   2,
+   0
+  ],
+  "cpts-nougaro.mssante.fr": [
+   1,
+   1,
+   0
+  ],
+  "cpts.hauts.cantons.mssante.fr": [
+   1,
+   1,
+   0
+  ],
+  "esantepdl.mssante.fr": [
+   2241,
+   4,
+   12
+  ],
+  "gh-saintesangely.mssante.fr": [
+   492,
+   1,
+   0
+  ],
+  "ght85.mssante.fr": [
+   941,
+   1,
+   0
+  ],
+  "ght974.mssante.fr": [
+   842,
+   1,
+   0
+  ],
+  "ghu-paris.mssante.fr": [
+   647,
+   0,
+   1
+  ],
+  "hcs-sante.mssante.fr": [
+   618,
+   3,
+   2
+  ],
+  "hnfc.mssante.fr": [
+   620,
+   1,
+   0
+  ],
+  "infirmier.mssante.fr": [
+   17260,
+   70,
+   54
+  ],
+  "inicea.mssante.fr": [
+   1287,
+   1,
+   0
+  ],
+  "interop-mssante.apicrypt.org": [
+   23973,
+   3,
+   0
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   8791,
+   37,
+   49
+  ],
+  "medecin.mssante.fr": [
+   66365,
+   52,
+   57
+  ],
+  "orthophoniste.mssante.fr": [
+   9440,
+   24,
+   47
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1311,
+   5,
+   2
+  ],
+  "pharmacien.mssante.fr": [
+   7588,
+   23,
+   17
+  ],
+  "pharmacien.oc.mssante.fr": [
+   2088,
+   1,
+   1
+  ],
+  "portlanouvelle.mssante.fr": [
+   11,
+   1,
+   0
+  ],
+  "pro.mssante.fr": [
+   26892,
+   76,
+   83
+  ],
+  "ramsaysante.mssante.fr": [
+   1006,
+   1,
+   0
+  ],
+  "sage-femme.mssante.fr": [
+   5872,
+   3,
+   2
+  ],
+  "santelys.mssante.fr": [
+   352,
+   0,
+   1
+  ],
+  "ssa.mssante.fr": [
+   5624,
+   2,
+   0
+  ],
+  "sti29.mssante.fr": [
+   31,
+   1,
+   0
+  ]
+ },
+ "fetched_at": "2026-12-06T11:43:23+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 567442,
+ "modifications": null,
+ "national": {
+  "creations": 357,
+  "suppressions": 460,
+  "total_bal": 567235
+ },
+ "par_type": {
+  "ORG": 94105,
+  "PER": 473130
+ },
+ "source_fingerprint": "6581e4d20c88eca467c1cf5aba2d9599f9887be8c702db10d9ba6d5fc88e7fd8",
+ "source_timestamp": "2026-12-06T10:25:00",
+ "statut": "nominal"
+}
