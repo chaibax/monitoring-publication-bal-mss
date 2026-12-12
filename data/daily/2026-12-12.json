@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-12",
+ "diffusion": {
+  "delai_secondes": 157,
+  "depose_le": "2026-12-12T09:12:37.852000+00:00",
+  "empreinte_miroir": "956d0877fdc19d7f54ce2992d74ec0fddc4f8b3b",
+  "genere_le": "2026-12-12T10:10:00",
+  "mesure": true
+ },
+ "domaines": {
+  "a-3-s.mssante.fr": [
+   30,
+   1,
+   0
+  ],
+  "agduc.aura.mssante.fr": [
+   202,
+   4,
+   0
+  ],
+  "ahbretagne.mssante.fr": [
+   156,
+   3,
+   0
+  ],
+  "ahsm.mssante.fr": [
+   1088,
+   1,
+   0
+  ],
+  "almaviva-sante.mssante.fr": [
+   81,
+   1,
+   0
+  ],
+  "apajh33.mssante.fr": [
+   53,
+   4,
+   1
+  ],
+  "aphm.mssante.fr": [
+   3006,
+   0,
+   3
+  ],
+  "aphp.mssante.fr": [
+   12590,
+   1,
+   0
+  ],
+  "ardevie.mssante.fr": [
+   33,
+   0,
+   1
+  ],
+  "armorsante.mssante.fr": [
+   1103,
+   2,
+   6
+  ],
+  "ars13.mssante.fr": [
+   16,
+   2,
+   0
+  ],
+  "aura.mssante.fr": [
+   63889,
+   40,
+   3
+  ],
+  "aural.aura.mssante.fr": [
+   197,
+   0,
+   1
+  ],
+  "axigatelink.mssante.fr": [
+   822,
+   3,
+   0
+  ],
+  "bergonie.mssante.fr": [
+   228,
+   1,
+   0
+  ],
+  "biomnis.mssante.fr": [
+   54,
+   1,
+   0
+  ],
+  "centre-bourges.mssante.fr": [
+   15,
+   1,
+   0
+  ],
+  "cesap.mssante.fr": [
+   35,
+   2,
+   0
+  ],
+  "ch-albi.mssante.fr": [
+   274,
+   3,
+   0
+  ],
+  "ch-alpes-leman.aura.mssante.fr": [
+   513,
+   1,
+   0
+  ],
+  "ch-angouleme.mssante.fr": [
+   379,
+   1,
+   0
+  ],
+  "ch-annecygenevois.aura.mssante.fr": [
+   893,
+   1,
+   0
+  ],
+  "ch-aurillac.mssante.fr": [
+   221,
+   2,
+   0
+  ],
+  "ch-beauvais.mssante.fr": [
+   818,
+   0,
+   2
+  ],
+  "ch-briancon.mssante.fr": [
+   201,
+   0,
+   1
+  ],
+  "ch-cadillac.mssante.fr": [
+   100,
+   0,
+   1
+  ],
+  "ch-chalonsenchampagne.mssante.fr": [
+   253,
+   1,
+   0
+  ],
+  "ch-chaudesaigues.aura.mssante.fr": [
+   5,
+   1,
+   0
+  ],
+  "ch-corbie.mssante.fr": [
+   42,
+   1,
+   0
+  ],
+  "ch-evauxlesbains.mssante.fr": [
+   26,
+   0,
+   1
+  ],
+  "ch-hautanjou.mssante.fr": [
+   263,
+   1,
+   0
+  ],
+  "ch-hco.mssante.fr": [
+   56,
+   1,
+   1
+  ],
+  "ch-labasseterre.mssante.fr": [
+   121,
+   0,
+   14
+  ],
+  "ch-lannemezan.mssante.fr": [
+   47,
+   1,
+   0
+  ],
+  "ch-le-vinatier.aura.mssante.fr": [
+   357,
+   1,
+   0
+  ],
+  "ch-lemans.mssante.fr": [
+   751,
+   1,
+   0
+  ],
+  "ch-saintgaudens.mssante.fr": [
+   60,
+   1,
+   0
+  ],
+  "ch-troyes.mssante.fr": [
+   622,
+   1,
+   0
+  ],
+  "ch-valence.aura.mssante.fr": [
+   586,
+   1,
+   0
+  ],
+  "ch-valenciennes.mssante.fr": [
+   582,
+   3,
+   0
+  ],
+  "chi-elbeuf-louviers.mssante.fr": [
+   269,
+   0,
+   1
+  ],
+  "chi-hmv.mssante.fr": [
+   104,
+   0,
+   1
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5200,
+   13,
+   17
+  ],
+  "chms.aura.mssante.fr": [
+   772,
+   1,
+   0
+  ],
+  "chorus.mssante.fr": [
+   1029,
+   0,
+   159
+  ],
+  "chr-metz-thionville.mssante.fr": [
+   708,
+   0,
+   1
+  ],
+  "chru-nancy.mssante.fr": [
+   2008,
+   0,
+   8
+  ],
+  "chru-strasbourg.mssante.fr": [
+   2089,
+   1,
+   0
+  ],
+  "chu-amiens.mssante.fr": [
+   1582,
+   2,
+   2
+  ],
+  "chu-angers.mssante.fr": [
+   2254,
+   2,
+   0
+  ],
+  "chu-besancon.mssante.fr": [
+   1201,
+   1,
+   0
+  ],
+  "chu-bordeaux.mssante.fr": [
+   2914,
+   0,
+   2
+  ],
+  "chu-caen.mssante.fr": [
+   813,
+   0,
+   1
+  ],
+  "chu-clermontferrand.aura.mssante.fr": [
+   1270,
+   1,
+   1
+  ],
+  "chu-grenoble.aura.mssante.fr": [
+   2344,
+   2,
+   0
+  ],
+  "chu-guyane.mssante.fr": [
+   251,
+   7,
+   0
+  ],
+  "chu-limoges.mssante.fr": [
+   2253,
+   0,
+   1
+  ],
+  "chu-lyon.aura.mssante.fr": [
+   6811,
+   8,
+   6
+  ],
+  "chu-nantes.mssante.fr": [
+   3863,
+   2,
+   0
+  ],
+  "chu-orleans.mssante.fr": [
+   648,
+   1,
+   0
+  ],
+  "chu-poitiers.mssante.fr": [
+   1195,
+   0,
+   1
+  ],
+  "chu-reims.mssante.fr": [
+   2147,
+   2,
+   0
+  ],
+  "chu-rennes.mssante.fr": [
+   1594,
+   1,
+   0
+  ],
+  "chu-rouen.mssante.fr": [
+   1623,
+   1,
+   2
+  ],
+  "chu-toulouse.mssante.fr": [
+   8589,
+   1,
+   0
+  ],
+  "clb.aura.mssante.fr": [
+   447,
+   1,
+   2
+  ],
+  "clinique-pasteur-toulouse.mssante.fr": [
+   324,
+   2,
+   0
+  ],
+  "cliniquedescedres.aura.mssante.fr": [
+   95,
+   0,
+   1
+  ],
+  "ctguyane.mssante.fr": [
+   19,
+   1,
+   0
+  ],
+  "destia.mssante.fr": [
+   53,
+   1,
+   0
+  ],
+  "diaconat-mulhouse.mssante.fr": [
+   114,
+   0,
+   1
+  ],
+  "easycrypt.mssante.fr": [
+   211,
+   1,
+   0
+  ],
+  "efs.mssante.fr": [
+   662,
+   2,
+   0
+  ],
+  "ehpad-saint-martin.mssante.fr": [
+   4,
+   3,
+   0
+  ],
+  "ehpadbiscarrosse.mssante.fr": [
+   4,
+   3,
+   0
+  ],
+  "elsanoccitanie.mssante.fr": [
+   36,
+   0,
+   8
+  ],
+  "emeis.mssante.fr": [
+   3183,
+   3,
+   1
+  ],
+  "enovacom.mssante.fr": [
+   217,
+   1,
+   0
+  ],
+  "ergotherapeute.oc.mssante.fr": [
+   63,
+   1,
+   0
+  ],
+  "esantepdl.mssante.fr": [
+   2253,
+   8,
+   0
+  ],
+  "fhm.mssante.fr": [
+   149,
+   1,
+   0
+  ],
+  "filieris.mssante.fr": [
+   286,
+   1,
+   0
+  ],
+  "for.mssante.fr": [
+   654,
+   1,
+   0
+  ],
+  "gh-centrebretagne.mssante.fr": [
+   400,
+   2,
+   0
+  ],
+  "ghbs.mssante.fr": [
+   951,
+   0,
+   1
+  ],
+  "had-bdr.mssante.fr": [
+   5,
+   1,
+   0
+  ],
+  "hcs-sante.mssante.fr": [
+   622,
+   1,
+   0
+  ],
+  "hopital-lamastre.aura.mssante.fr": [
+   37,
+   0,
+   1
+  ],
+  "hopital-saint-joseph.mssante.fr": [
+   820,
+   0,
+   2
+  ],
+  "hospigrandouest.mssante.fr": [
+   721,
+   0,
+   2
+  ],
+  "hpgn.mssante.fr": [
+   36,
+   8,
+   0
+  ],
+  "ihope.aura.mssante.fr": [
+   44,
+   0,
+   2
+  ],
+  "infirmier.mssante.fr": [
+   17411,
+   119,
+   82
+  ],
+  "infirmier.oc.mssante.fr": [
+   2279,
+   5,
+   0
+  ],
+  "inicea.mssante.fr": [
+   1289,
+   1,
+   0
+  ],
+  "institut-strauss.mssante.fr": [
+   139,
+   6,
+   3
+  ],
+  "institut-universitaire-cancer.mssante.fr": [
+   586,
+   1,
+   0
+  ],
+  "interop-mssante.apicrypt.org": [
+   24013,
+   15,
+   5
+  ],
+  "ipc-unicancer.mssante.fr": [
+   303,
+   0,
+   1
+  ],
+  "laposte.mssante.fr": [
+   598,
+   1,
+   0
+  ],
+  "larnay-sagesse.mssante.fr": [
+   5,
+   1,
+   1
+  ],
+  "lgpi.mssante.fr": [
+   3894,
+   0,
+   2
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   8842,
+   45,
+   42
+  ],
+  "medecin.mssante.fr": [
+   66627,
+   63,
+   48
+  ],
+  "medecin.oc.mssante.fr": [
+   4845,
+   4,
+   3
+  ],
+  "mgen.mssante.fr": [
+   405,
+   2,
+   1
+  ],
+  "na.mssante.fr": [
+   3723,
+   1,
+   2
+  ],
+  "o-lambret.mssante.fr": [
+   580,
+   2,
+   0
+  ],
+  "oc.mssante.fr": [
+   343,
+   1,
+   0
+  ],
+  "orange.mssante.fr": [
+   47,
+   3,
+   2
+  ],
+  "org.oc.mssante.fr": [
+   99,
+   0,
+   1
+  ],
+  "orthophoniste.mssante.fr": [
+   9493,
+   39,
+   38
+  ],
+  "paca.mssante.fr": [
+   1989,
+   2,
+   0
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1321,
+   3,
+   3
+  ],
+  "pharmacie.hdf.mssante.fr": [
+   481,
+   1,
+   0
+  ],
+  "pharmacien.mssante.fr": [
+   7613,
+   20,
+   27
+  ],
+  "pharmacien.oc.mssante.fr": [
+   2097,
+   1,
+   0
+  ],
+  "pharmacrypt.mssante.fr": [
+   457,
+   2,
+   0
+  ],
+  "pro.mssante.fr": [
+   27039,
+   86,
+   94
+  ],
+  "psychomotricien.oc.mssante.fr": [
+   249,
+   2,
+   0
+  ],
+  "radiologie35.mssante.fr": [
+   13,
+   13,
+   0
+  ],
+  "ramsaysante.mssante.fr": [
+   1015,
+   2,
+   0
+  ],
+  "saame.mssante.fr": [
+   16,
+   1,
+   1
+  ],
+  "sage-femme.mssante.fr": [
+   5886,
+   9,
+   2
+  ],
+  "sage-femme.oc.mssante.fr": [
+   445,
+   1,
+   0
+  ],
+  "sante-grand-est.mssante.fr": [
+   426,
+   2,
+   0
+  ],
+  "serena.asso.mssante.fr": [
+   30,
+   1,
+   0
+  ],
+  "sosan.mssante.fr": [
+   116,
+   3,
+   0
+  ],
+  "ugecam-alpc.cnamts.mssante.fr": [
+   81,
+   1,
+   0
+  ]
+ },
+ "fetched_at": "2026-12-12T17:58:44+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 569115,
+ "modifications": null,
+ "national": {
+  "creations": 636,
+  "suppressions": 617,
+  "total_bal": 568906
+ },
+ "par_type": {
+  "ORG": 94348,
+  "PER": 474558
+ },
+ "source_fingerprint": "17af0909dc156c31dc93ac949cff3eee09d26541ed5d7f316e8f4f458ff6f29a",
+ "source_timestamp": "2026-12-12T10:10:00",
+ "statut": "nominal"
+}
