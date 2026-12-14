@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-13",
+ "diffusion": {
+  "delai_secondes": 171,
+  "depose_le": "2026-12-13T09:29:51.687000+00:00",
+  "empreinte_miroir": "6ae9710cfd57353913e30489db81d805c03e8a1e",
+  "genere_le": "2026-12-13T10:27:00",
+  "mesure": true
+ },
+ "domaines": {
+  "addictions-france-34.mssante.fr": [
+   5,
+   5,
+   0
+  ],
+  "ahsm.mssante.fr": [
+   1087,
+   0,
+   1
+  ],
+  "aphm.mssante.fr": [
+   3009,
+   3,
+   0
+  ],
+  "aura.mssante.fr": [
+   63885,
+   1,
+   5
+  ],
+  "ch-beauvais.mssante.fr": [
+   820,
+   2,
+   0
+  ],
+  "ch-cayenne.mssante.fr": [
+   8,
+   1,
+   0
+  ],
+  "ch-chalon71.mssante.fr": [
+   1259,
+   0,
+   1
+  ],
+  "ch-troyes.mssante.fr": [
+   624,
+   4,
+   2
+  ],
+  "chi-elbeuf-louviers.mssante.fr": [
+   270,
+   1,
+   0
+  ],
+  "chicas-gap.mssante.fr": [
+   337,
+   0,
+   1
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5191,
+   9,
+   18
+  ],
+  "chorus.mssante.fr": [
+   1029,
+   1,
+   1
+  ],
+  "chru-nancy.mssante.fr": [
+   2016,
+   8,
+   0
+  ],
+  "chu-amiens.mssante.fr": [
+   1582,
+   1,
+   1
+  ],
+  "chu-besancon.mssante.fr": [
+   1200,
+   0,
+   1
+  ],
+  "chu-bordeaux.mssante.fr": [
+   2915,
+   1,
+   0
+  ],
+  "chu-dijon.mssante.fr": [
+   3019,
+   0,
+   1
+  ],
+  "chu-guyane.mssante.fr": [
+   250,
+   0,
+   1
+  ],
+  "chu-limoges.mssante.fr": [
+   2251,
+   0,
+   2
+  ],
+  "chu-lyon.aura.mssante.fr": [
+   6813,
+   3,
+   1
+  ],
+  "chu-nantes.mssante.fr": [
+   3860,
+   0,
+   3
+  ],
+  "chu-poitiers.mssante.fr": [
+   1196,
+   1,
+   0
+  ],
+  "chu-reims.mssante.fr": [
+   2144,
+   0,
+   3
+  ],
+  "chu-rennes.mssante.fr": [
+   1593,
+   0,
+   1
+  ],
+  "chu-rouen.mssante.fr": [
+   1623,
+   1,
+   1
+  ],
+  "chu-toulouse.mssante.fr": [
+   8589,
+   1,
+   1
+  ],
+  "clinique-st-francois.mssante.fr": [
+   22,
+   0,
+   1
+  ],
+  "cpts-e-rhony.mssante.fr": [
+   1,
+   1,
+   0
+  ],
+  "diaconat-mulhouse.mssante.fr": [
+   115,
+   1,
+   0
+  ],
+  "emeis.mssante.fr": [
+   3184,
+   1,
+   0
+  ],
+  "esantepdl.mssante.fr": [
+   2250,
+   3,
+   6
+  ],
+  "fede31.admr.mssante.fr": [
+   25,
+   25,
+   0
+  ],
+  "ghpp.aura.mssante.fr": [
+   281,
+   0,
+   1
+  ],
+  "hcs-sante.mssante.fr": [
+   624,
+   4,
+   2
+  ],
+  "hopital-saint-joseph.mssante.fr": [
+   821,
+   1,
+   0
+  ],
+  "icm46.mssante.fr": [
+   67,
+   0,
+   1
+  ],
+  "ico.unicancer.mssante.fr": [
+   253,
+   0,
+   1
+  ],
+  "infirmier.mssante.fr": [
+   17416,
+   79,
+   74
+  ],
+  "interop-mssante.apicrypt.org": [
+   24009,
+   0,
+   4
+  ],
+  "ipc-unicancer.mssante.fr": [
+   304,
+   1,
+   0
+  ],
+  "letheron.mssante.fr": [
+   1,
+   1,
+   0
+  ],
+  "lgpi.mssante.fr": [
+   3895,
+   1,
+   0
+  ],
+  "lifen.mssante.fr": [
+   12485,
+   11,
+   23
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   8839,
+   38,
+   41
+  ],
+  "medecin.mssante.fr": [
+   66623,
+   52,
+   56
+  ],
+  "ohs-lorraine.mssante.fr": [
+   346,
+   0,
+   1
+  ],
+  "org.oc.mssante.fr": [
+   100,
+   1,
+   0
+  ],
+  "orthophoniste.mssante.fr": [
+   9480,
+   17,
+   30
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1318,
+   3,
+   6
+  ],
+  "pharmacien.mssante.fr": [
+   7617,
+   24,
+   20
+  ],
+  "pharmacrypt.mssante.fr": [
+   455,
+   0,
+   2
+  ],
+  "prevaly.mssante.fr": [
+   161,
+   1,
+   0
+  ],
+  "pro.mssante.fr": [
+   27047,
+   81,
+   73
+  ],
+  "ramsaysante.mssante.fr": [
+   1016,
+   1,
+   0
+  ],
+  "residence-le-colombier.mssante.fr": [
+   1,
+   1,
+   0
+  ],
+  "sage-femme.mssante.fr": [
+   5884,
+   4,
+   6
+  ]
+ },
+ "fetched_at": "2026-12-14T02:25:19+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 569117,
+ "modifications": null,
+ "national": {
+  "creations": 395,
+  "suppressions": 393,
+  "total_bal": 568908
+ },
+ "par_type": {
+  "ORG": 94373,
+  "PER": 474535
+ },
+ "source_fingerprint": "459f9f8bd63d0ee3f748673d55dfb9560732b83d2741d7312aac55ebe22d50eb",
+ "source_timestamp": "2026-12-13T10:27:00",
+ "statut": "nominal"
+}
