@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-20",
+ "diffusion": {
+  "delai_secondes": 149,
+  "depose_le": "2026-12-20T04:07:29.206000+00:00",
+  "empreinte_miroir": "129f3d0443ca64d00c45ed67af6c6deaa38347fd",
+  "genere_le": "2026-12-20T05:05:00",
+  "mesure": true
+ },
+ "domaines": {
+  "ahbretagne.mssante.fr": [
+   153,
+   0,
+   3
+  ],
+  "ahsm.mssante.fr": [
+   1087,
+   1,
+   0
+  ],
+  "aphp.mssante.fr": [
+   12593,
+   0,
+   1
+  ],
+  "aura.mssante.fr": [
+   63978,
+   1,
+   7
+  ],
+  "ch-alpes-leman.aura.mssante.fr": [
+   513,
+   0,
+   1
+  ],
+  "ch-chalon71.mssante.fr": [
+   1261,
+   0,
+   1
+  ],
+  "ch-chalonsenchampagne.mssante.fr": [
+   252,
+   0,
+   1
+  ],
+  "ch-cholet.mssante.fr": [
+   591,
+   0,
+   2
+  ],
+  "ch-dax.mssante.fr": [
+   1229,
+   0,
+   1
+  ],
+  "ch-edouard-toulouse.mssante.fr": [
+   475,
+   0,
+   1
+  ],
+  "ch-epernay.mssante.fr": [
+   198,
+   0,
+   1
+  ],
+  "ch-ham.mssante.fr": [
+   22,
+   0,
+   1
+  ],
+  "ch-lepuy.aura.mssante.fr": [
+   343,
+   0,
+   1
+  ],
+  "ch-libourne.mssante.fr": [
+   310,
+   0,
+   1
+  ],
+  "ch-tarbes-lourdes.mssante.fr": [
+   127,
+   6,
+   0
+  ],
+  "ch-tarbes-vic.mssante.fr": [
+   117,
+   2,
+   0
+  ],
+  "ch-troyes.mssante.fr": [
+   624,
+   1,
+   1
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5224,
+   15,
+   16
+  ],
+  "chorus.mssante.fr": [
+   939,
+   1,
+   1
+  ],
+  "chru-nancy.mssante.fr": [
+   2022,
+   0,
+   1
+  ],
+  "chu-dijon.mssante.fr": [
+   3025,
+   0,
+   1
+  ],
+  "chu-grenoble.aura.mssante.fr": [
+   2341,
+   0,
+   1
+  ],
+  "chu-lyon.aura.mssante.fr": [
+   6828,
+   1,
+   0
+  ],
+  "chu-nantes.mssante.fr": [
+   4005,
+   0,
+   1
+  ],
+  "chu-rouen.mssante.fr": [
+   1853,
+   3,
+   1
+  ],
+  "chu-toulouse.mssante.fr": [
+   8595,
+   1,
+   0
+  ],
+  "cjp.aura.mssante.fr": [
+   43,
+   0,
+   1
+  ],
+  "curie.mssante.fr": [
+   532,
+   0,
+   1
+  ],
+  "epsm-loiret.mssante.fr": [
+   61,
+   0,
+   1
+  ],
+  "esantepdl.mssante.fr": [
+   2247,
+   2,
+   11
+  ],
+  "fondation-ove.mssante.fr": [
+   403,
+   1,
+   0
+  ],
+  "ght-gpne.mssante.fr": [
+   866,
+   0,
+   1
+  ],
+  "ght974.mssante.fr": [
+   848,
+   1,
+   0
+  ],
+  "hcs-sante.mssante.fr": [
+   624,
+   1,
+   1
+  ],
+  "icl-nancy.mssante.fr": [
+   235,
+   0,
+   1
+  ],
+  "infirmier.mssante.fr": [
+   17611,
+   64,
+   53
+  ],
+  "interop-mssante.apicrypt.org": [
+   24031,
+   10,
+   0
+  ],
+  "lgpi.mssante.fr": [
+   3893,
+   0,
+   4
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   8980,
+   49,
+   24
+  ],
+  "medecin.mssante.fr": [
+   66874,
+   50,
+   57
+  ],
+  "medecin.oc.mssante.fr": [
+   4841,
+   1,
+   0
+  ],
+  "mspb.mssante.fr": [
+   296,
+   0,
+   1
+  ],
+  "orthophoniste.mssante.fr": [
+   9586,
+   44,
+   32
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1330,
+   5,
+   8
+  ],
+  "pharmacie-paca.mssante.fr": [
+   1400,
+   1,
+   2
+  ],
+  "pharmacien.mssante.fr": [
+   7666,
+   17,
+   21
+  ],
+  "pro.mssante.fr": [
+   27288,
+   74,
+   63
+  ],
+  "sage-femme.mssante.fr": [
+   5885,
+   5,
+   3
+  ],
+  "softwaymedical.mssante.fr": [
+   152,
+   0,
+   1
+  ],
+  "sos-medecins.mssante.fr": [
+   244,
+   0,
+   1
+  ]
+ },
+ "fetched_at": "2026-12-20T09:14:32+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 570517,
+ "modifications": null,
+ "national": {
+  "creations": 357,
+  "suppressions": 332,
+  "total_bal": 570305
+ },
+ "par_type": {
+  "ORG": 94796,
+  "PER": 475509
+ },
+ "source_fingerprint": "7a21267d04277629761753cdf7e2e0738bbf193a7e3169f875c5885529067608",
+ "source_timestamp": "2026-12-20T05:05:00",
+ "statut": "nominal"
+}
