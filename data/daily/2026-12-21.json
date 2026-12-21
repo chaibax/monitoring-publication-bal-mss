@@ -1,0 +1,823 @@
+{
+ "date": "2026-12-21",
+ "diffusion": {
+  "delai_secondes": 178,
+  "depose_le": "2026-12-21T03:38:58.973000+00:00",
+  "empreinte_miroir": "e409a09c8d14110f1313ec1aa7b6e128c8354a98",
+  "genere_le": "2026-12-21T04:36:00",
+  "mesure": true
+ },
+ "domaines": {
+  "a-3-s.mssante.fr": [
+   26,
+   0,
+   1
+  ],
+  "abrapa-ehpad-lutzelhouse.mssante.fr": [
+   1,
+   0,
+   1
+  ],
+  "adapa-cotebasque.mssante.fr": [
+   6,
+   0,
+   1
+  ],
+  "adapei2b.mssante.fr": [
+   6,
+   0,
+   1
+  ],
+  "adapei35.mssante.fr": [
+   40,
+   0,
+   2
+  ],
+  "adapeimeuse.mssante.fr": [
+   13,
+   0,
+   2
+  ],
+  "adei.mssante.fr": [
+   105,
+   0,
+   1
+  ],
+  "adiad.mssante.fr": [
+   9,
+   0,
+   1
+  ],
+  "adpep66.mssante.fr": [
+   22,
+   0,
+   1
+  ],
+  "alister-autonomie.mssante.fr": [
+   16,
+   0,
+   1
+  ],
+  "altriane.mssante.fr": [
+   89,
+   0,
+   1
+  ],
+  "apajh09.mssante.fr": [
+   20,
+   0,
+   2
+  ],
+  "apajh95.mssante.fr": [
+   31,
+   0,
+   2
+  ],
+  "apea34.mssante.fr": [
+   2,
+   0,
+   1
+  ],
+  "apef.mssante.fr": [
+   6,
+   0,
+   1
+  ],
+  "apefarles.mssante.fr": [
+   3,
+   0,
+   1
+  ],
+  "apei-aube.mssante.fr": [
+   38,
+   0,
+   1
+  ],
+  "apei-bethune.mssante.fr": [
+   3,
+   0,
+   2
+  ],
+  "apeimbge.mssante.fr": [
+   8,
+   0,
+   3
+  ],
+  "apf.bfc.mssante.fr": [
+   100,
+   0,
+   1
+  ],
+  "aphm.mssante.fr": [
+   3010,
+   1,
+   0
+  ],
+  "aphp.mssante.fr": [
+   12594,
+   1,
+   0
+  ],
+  "aprevya.mssante.fr": [
+   26,
+   0,
+   1
+  ],
+  "ariege-assistance.mssante.fr": [
+   4,
+   0,
+   1
+  ],
+  "arpavie.mssante.fr": [
+   165,
+   0,
+   3
+  ],
+  "asei.asso.mssante.fr": [
+   1521,
+   0,
+   13
+  ],
+  "asfa.mssante.fr": [
+   66,
+   0,
+   1
+  ],
+  "asm13.mssante.fr": [
+   88,
+   0,
+   1
+  ],
+  "asso-fouque.mssante.fr": [
+   16,
+   0,
+   1
+  ],
+  "asso-viasenior.mssante.fr": [
+   5,
+   0,
+   1
+  ],
+  "aura.mssante.fr": [
+   63983,
+   5,
+   0
+  ],
+  "axeoservices.mssante.fr": [
+   22,
+   0,
+   3
+  ],
+  "cancer-martinique.mssante.fr": [
+   1,
+   0,
+   2
+  ],
+  "caps-54-51.com.mssante.fr": [
+   216,
+   0,
+   5
+  ],
+  "ccas-toulon.mssante.fr": [
+   27,
+   0,
+   1
+  ],
+  "cealsace.mssante.fr": [
+   249,
+   0,
+   1
+  ],
+  "cgm.mssante.fr": [
+   13069,
+   0,
+   1
+  ],
+  "ch-alpes-leman.aura.mssante.fr": [
+   514,
+   1,
+   0
+  ],
+  "ch-arles.mssante.fr": [
+   246,
+   0,
+   1
+  ],
+  "ch-aubagne.mssante.fr": [
+   201,
+   0,
+   2
+  ],
+  "ch-cambrai.mssante.fr": [
+   132,
+   0,
+   1
+  ],
+  "ch-camiers.mssante.fr": [
+   67,
+   0,
+   1
+  ],
+  "ch-carcassonne.mssante.fr": [
+   321,
+   0,
+   1
+  ],
+  "ch-chalon71.mssante.fr": [
+   1262,
+   1,
+   0
+  ],
+  "ch-chalonsenchampagne.mssante.fr": [
+   253,
+   1,
+   0
+  ],
+  "ch-dax.mssante.fr": [
+   1230,
+   1,
+   0
+  ],
+  "ch-denain.mssante.fr": [
+   301,
+   0,
+   1
+  ],
+  "ch-epernay.mssante.fr": [
+   197,
+   0,
+   1
+  ],
+  "ch-fourmies.mssante.fr": [
+   76,
+   0,
+   1
+  ],
+  "ch-ham.mssante.fr": [
+   23,
+   1,
+   0
+  ],
+  "ch-lecateau.mssante.fr": [
+   105,
+   0,
+   2
+  ],
+  "ch-lenouvion.mssante.fr": [
+   24,
+   0,
+   1
+  ],
+  "ch-lepuy.aura.mssante.fr": [
+   344,
+   1,
+   0
+  ],
+  "ch-libourne.mssante.fr": [
+   311,
+   1,
+   0
+  ],
+  "ch-perpignan.mssante.fr": [
+   339,
+   0,
+   1
+  ],
+  "ch-ponteils.mssante.fr": [
+   11,
+   0,
+   2
+  ],
+  "ch-stquentin.mssante.fr": [
+   209,
+   0,
+   1
+  ],
+  "ch-tourcoing.mssante.fr": [
+   434,
+   2,
+   1
+  ],
+  "ch-troyes.mssante.fr": [
+   624,
+   1,
+   1
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5221,
+   5,
+   8
+  ],
+  "chirurgien-dentiste.oc.mssante.fr": [
+   497,
+   0,
+   1
+  ],
+  "chru-nancy.mssante.fr": [
+   2023,
+   2,
+   1
+  ],
+  "chsa.mssante.fr": [
+   132,
+   0,
+   1
+  ],
+  "chu-grenoble.aura.mssante.fr": [
+   2342,
+   1,
+   0
+  ],
+  "chu-martinique.mssante.fr": [
+   881,
+   0,
+   1
+  ],
+  "chu-nantes.mssante.fr": [
+   4006,
+   1,
+   0
+  ],
+  "chu-toulouse.mssante.fr": [
+   8586,
+   1,
+   10
+  ],
+  "clairejoie.mssante.fr": [
+   38,
+   0,
+   1
+  ],
+  "clinalliance-smr.mssante.fr": [
+   42,
+   0,
+   1
+  ],
+  "clinique-saint-martin.mssante.fr": [
+   21,
+   0,
+   1
+  ],
+  "clinique-st-jean.mssante.fr": [
+   38,
+   0,
+   1
+  ],
+  "coallia.mssante.fr": [
+   43,
+   0,
+   1
+  ],
+  "crcdc-paca.mssante.fr": [
+   22,
+   0,
+   1
+  ],
+  "crfmolini.mssante.fr": [
+   6,
+   0,
+   1
+  ],
+  "croix-rouge.mssante.fr": [
+   758,
+   0,
+   4
+  ],
+  "dac-c3s.mssante.fr": [
+   20,
+   0,
+   1
+  ],
+  "dieteticien.oc.mssante.fr": [
+   139,
+   0,
+   2
+  ],
+  "ditepavenir.mssante.fr": [
+   0,
+   0,
+   1
+  ],
+  "domusvi.mssante.fr": [
+   218,
+   0,
+   1
+  ],
+  "ehpad.oc.mssante.fr": [
+   78,
+   0,
+   1
+  ],
+  "esantepdl.mssante.fr": [
+   2244,
+   4,
+   7
+  ],
+  "fede12.admr.mssante.fr": [
+   111,
+   0,
+   1
+  ],
+  "federation-apajh.mssante.fr": [
+   220,
+   0,
+   1
+  ],
+  "fondation-ove.mssante.fr": [
+   398,
+   0,
+   5
+  ],
+  "fondation-santeservice.mssante.fr": [
+   227,
+   0,
+   1
+  ],
+  "fondationdiaconesses.mssante.fr": [
+   78,
+   0,
+   2
+  ],
+  "fpev.mssante.fr": [
+   95,
+   0,
+   1
+  ],
+  "ghemm.mssante.fr": [
+   368,
+   0,
+   2
+  ],
+  "ght974.mssante.fr": [
+   846,
+   0,
+   2
+  ],
+  "ghvq82.mssante.fr": [
+   50,
+   0,
+   1
+  ],
+  "grand-est.mssante.fr": [
+   21,
+   0,
+   1
+  ],
+  "groupeb2a.mssante.fr": [
+   48,
+   0,
+   1
+  ],
+  "groupeclinipole.mssante.fr": [
+   24,
+   0,
+   1
+  ],
+  "hadnice.mssante.fr": [
+   120,
+   0,
+   1
+  ],
+  "hcs-sante.mssante.fr": [
+   624,
+   1,
+   1
+  ],
+  "hopital-lozere.mssante.fr": [
+   222,
+   0,
+   1
+  ],
+  "hopitalbourbonne.mssante.fr": [
+   12,
+   0,
+   1
+  ],
+  "hovia.mssante.fr": [
+   62,
+   0,
+   1
+  ],
+  "icl-nancy.mssante.fr": [
+   234,
+   1,
+   2
+  ],
+  "icm46.mssante.fr": [
+   68,
+   0,
+   1
+  ],
+  "idel-grandest.mssante.fr": [
+   32,
+   0,
+   3
+  ],
+  "infirmier.guyane.mssante.fr": [
+   41,
+   0,
+   1
+  ],
+  "infirmier.mssante.fr": [
+   17591,
+   25,
+   45
+  ],
+  "infirmier.oc.mssante.fr": [
+   2276,
+   0,
+   11
+  ],
+  "inoviegroup.mssante.fr": [
+   950,
+   0,
+   2
+  ],
+  "institut-universitaire-cancer.mssante.fr": [
+   584,
+   0,
+   2
+  ],
+  "institut-vernes.mssante.fr": [
+   34,
+   0,
+   1
+  ],
+  "interop-mssante.apicrypt.org": [
+   24034,
+   3,
+   0
+  ],
+  "jardins-flore.mssante.fr": [
+   1,
+   0,
+   1
+  ],
+  "korian.mssante.fr": [
+   639,
+   0,
+   2
+  ],
+  "laboratoire.mssante.fr": [
+   7,
+   0,
+   1
+  ],
+  "lgpi.mssante.fr": [
+   3895,
+   2,
+   0
+  ],
+  "lifen.mssante.fr": [
+   12303,
+   7,
+   87
+  ],
+  "lna-sante.mssante.fr": [
+   284,
+   0,
+   1
+  ],
+  "masseur-kinesitherapeute.mp.mssante.fr": [
+   12,
+   0,
+   1
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   8956,
+   3,
+   27
+  ],
+  "masseur-kinesitherapeute.oc.mssante.fr": [
+   1073,
+   0,
+   2
+  ],
+  "medecin.mp.mssante.fr": [
+   364,
+   0,
+   1
+  ],
+  "medecin.mssante.fr": [
+   66846,
+   19,
+   47
+  ],
+  "medecin.oc.mssante.fr": [
+   4826,
+   0,
+   15
+  ],
+  "meuse.mssante.fr": [
+   6,
+   0,
+   1
+  ],
+  "momad.mssante.fr": [
+   17,
+   0,
+   1
+  ],
+  "moselle.mssante.fr": [
+   88,
+   0,
+   1
+  ],
+  "msa.mssante.fr": [
+   442,
+   0,
+   2
+  ],
+  "mspb.mssante.fr": [
+   297,
+   1,
+   0
+  ],
+  "mutualite82.mssante.fr": [
+   24,
+   0,
+   1
+  ],
+  "noisetiers.mssante.fr": [
+   1,
+   0,
+   1
+  ],
+  "normandie-generations.mssante.fr": [
+   22,
+   0,
+   1
+  ],
+  "orthophoniste.mssante.fr": [
+   9562,
+   8,
+   32
+  ],
+  "orthophoniste.oc.mssante.fr": [
+   787,
+   0,
+   1
+  ],
+  "oxypharm.mssante.fr": [
+   59,
+   0,
+   1
+  ],
+  "paca.mssante.fr": [
+   1980,
+   0,
+   6
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1328,
+   3,
+   5
+  ],
+  "pharmacie-corse.mssante.fr": [
+   43,
+   0,
+   1
+  ],
+  "pharmacie-paca.mssante.fr": [
+   1377,
+   1,
+   24
+  ],
+  "pharmacien.mssante.fr": [
+   7662,
+   9,
+   13
+  ],
+  "pharmacien.oc.mssante.fr": [
+   2089,
+   0,
+   4
+  ],
+  "pharmacrypt.mssante.fr": [
+   455,
+   0,
+   4
+  ],
+  "plaisanceligny.mssante.fr": [
+   3,
+   0,
+   1
+  ],
+  "pro.mssante.fr": [
+   27246,
+   21,
+   63
+  ],
+  "pro.oc.mssante.fr": [
+   1426,
+   0,
+   1
+  ],
+  "psychologue.oc.mssante.fr": [
+   377,
+   0,
+   2
+  ],
+  "psychomotricien.oc.mssante.fr": [
+   251,
+   0,
+   1
+  ],
+  "sage-femme.mssante.fr": [
+   5883,
+   4,
+   6
+  ],
+  "sage-femme.oc.mssante.fr": [
+   446,
+   0,
+   1
+  ],
+  "saintelisabeth.mssante.fr": [
+   13,
+   0,
+   1
+  ],
+  "saintfrai.mssante.fr": [
+   13,
+   0,
+   1
+  ],
+  "salondeprovence.mssante.fr": [
+   5,
+   0,
+   7
+  ],
+  "sante-grand-est.mssante.fr": [
+   427,
+   0,
+   2
+  ],
+  "seisaam.mssante.fr": [
+   42,
+   0,
+   1
+  ],
+  "social.oc.mssante.fr": [
+   110,
+   0,
+   6
+  ],
+  "ssiad-le-picon.mssante.fr": [
+   2,
+   0,
+   1
+  ],
+  "ugecam-alpc.cnamts.mssante.fr": [
+   80,
+   0,
+   1
+  ],
+  "ugrm.mssante.fr": [
+   8,
+   0,
+   1
+  ],
+  "una-occitanie.mssante.fr": [
+   64,
+   0,
+   1
+  ],
+  "unapei60.mssante.fr": [
+   125,
+   0,
+   1
+  ],
+  "ussap.mssante.fr": [
+   128,
+   0,
+   1
+  ],
+  "venus.mssante.fr": [
+   62,
+   0,
+   1
+  ],
+  "vertcoteau.mssante.fr": [
+   20,
+   0,
+   1
+  ]
+ },
+ "fetched_at": "2026-12-21T10:23:33+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 570053,
+ "modifications": null,
+ "national": {
+  "creations": 139,
+  "suppressions": 603,
+  "total_bal": 569841
+ },
+ "par_type": {
+  "ORG": 94725,
+  "PER": 475116
+ },
+ "source_fingerprint": "89ea0181bc2df31978d108448e384fbd845c97a736dcbb2c91933fa730dd59d7",
+ "source_timestamp": "2026-12-21T04:36:00",
+ "statut": "nominal"
+}
