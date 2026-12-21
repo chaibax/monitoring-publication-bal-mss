@@ -1,0 +1,38 @@
+# Hébergement sur serveur (Coolify). Voir la décision 13 du journal.
+services:
+  web:
+    build:
+      context: .
+      target: web
+    restart: unless-stopped
+    mem_limit: 128m
+    expose: ["80"]
+    volumes:
+      - /srv/bal-mss/publie:/usr/share/nginx/html/data:ro
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/data/index.json"]
+      interval: 60s
+      timeout: 5s
+      start_period: 60s
+
+  collecteur:
+    build:
+      context: .
+      target: collecteur
+    restart: unless-stopped
+    mem_limit: 1g
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      - SITE_PUBLIE=${SITE_PUBLIE:-}
+      - TCHAP_HOMESERVER=${TCHAP_HOMESERVER:-}
+      - TCHAP_ROOM_ID=${TCHAP_ROOM_ID:-}
+    volumes:
+      - /srv/bal-mss/donnees:/donnees
+      - /srv/bal-mss/publie:/publie
+      - /srv/bal-mss/secrets:/secrets:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,time,sys; sys.exit(time.time()-os.path.getmtime('/donnees/etat/battement') > 7200)"]
+      interval: 300s
+      timeout: 10s
+      start_period: 1200s

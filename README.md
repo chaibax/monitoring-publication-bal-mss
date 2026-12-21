@@ -53,7 +53,24 @@ python -m ingest.cycle traitement  # cycle complet, 20 Mo
 
 Tests : `python -m pytest`
 
-## Automatisation
+## Hébergement sur serveur
+
+`compose.yml` lance deux conteneurs : `web` (site statique) et `collecteur`
+(un cycle par heure, voir `serveur/boucle.py`). Dossiers attendus sur l'hôte,
+appartenant à l'utilisateur 1000 :
+
+| Chemin | Contenu |
+|---|---|
+| `/srv/bal-mss/donnees/agregats` | copie initiale de `data/` |
+| `/srv/bal-mss/donnees/etat` | mémoire de l'outil, à sauvegarder, jamais servie |
+| `/srv/bal-mss/publie` | ce que sert le site |
+| `/srv/bal-mss/secrets/sel` | sel des empreintes |
+| `/srv/bal-mss/secrets/tchap-jeton` | facultatif, posé par `python3 .github/tchap-jeton.py --ssh HOTE` |
+| `/srv/bal-mss/secrets/healthcheck-url` | facultatif, veilleur externe |
+
+Variables facultatives : `SITE_PUBLIE`, `TCHAP_HOMESERVER`, `TCHAP_ROOM_ID`.
+
+## Automatisation (GitHub Actions)
 
 | Tâche | Cadence | Rôle |
 |---|---|---|

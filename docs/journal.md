@@ -301,6 +301,33 @@ sinon — pour que le canal d'alerte ne puisse pas, lui non plus, tomber en
 silence. Le compte robot doit être distinct de celui du destinataire : Matrix
 ne notifie pas ses propres messages.
 
+## 21/12/2026 — Hébergement sur serveur
+
+### Décision 13 — Une boucle sur un serveur plutôt que des tâches GitHub Actions
+
+**Motif.** Les deux longues pannes d'octobre et de novembre venaient des
+sources, pas de GitHub ; elles sont corrigées (décisions 10 et 12). Mais trois
+fragilités tenaient bien à l'hébergement : des tâches planifiées cinq fois par
+jour et exécutées une à trois fois, à des heures imprévisibles ; une mémoire
+logée dans un cache qui s'évince au bout de sept jours (décision 11) ; une mise
+en ligne par un tiers qui a déjà refusé de publier (décision 8).
+
+**Ce qui change.** Deux conteneurs décrits par `compose.yml`. Le collecteur
+(`serveur/boucle.py`) sonde la source toutes les heures et traite dans une
+copie de travail, promue seulement après le garde-fou. Le site est servi en
+fichiers statiques par nginx, qui ne voit que le dossier publié : la mémoire
+et les secrets n'y sont jamais montés. Le code de collecte est inchangé.
+
+**Changement de sel.** Le secret GitHub ne se relit pas ; le serveur a donc
+son propre sel, et sa mémoire a été reconstruite depuis l'extraction du jour.
+
+**Remontée humaine.** Alerte Tchap au troisième échec consécutif et au
+rétablissement, plus un veilleur externe facultatif, seul capable de signaler
+un serveur éteint. Les tickets GitHub disparaissent avec les tâches.
+
+**Ce qu'on perd.** Les agrégats ne sont plus commités chaque jour : la
+référence est sur le serveur, sauvegardée, et consultable sous `/data/`.
+
 ---
 
 ## Surprises sur les données

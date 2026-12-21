@@ -38,9 +38,10 @@ from ingest.sources import (
 )
 
 RACINE = Path(__file__).resolve().parent.parent
-DOSSIER_AGREGATS = RACINE / "data" / "daily"
-DOSSIER_INSTANTANES = RACINE / "data" / "snapshots"
-CHEMIN_CALENDRIER = RACINE / "data" / "calendrier-publications.json"
+DONNEES = Path(os.environ.get("MONITORING_DONNEES", RACINE / "data"))
+DOSSIER_AGREGATS = DONNEES / "daily"
+DOSSIER_INSTANTANES = DONNEES / "snapshots"
+CHEMIN_CALENDRIER = DONNEES / "calendrier-publications.json"
 CHEMIN_ETAT = Path(os.environ.get("MONITORING_ETAT", RACINE / ".cache" / "etat.bin"))
 
 
@@ -150,7 +151,7 @@ def traitement():
     ecrire_etat(CHEMIN_ETAT, observation.empreintes_par_domaine, sel=sel(), jour=jour)
 
     return {
-        "ecrit": str(destination.relative_to(RACINE)),
+        "ecrit": str(destination.relative_to(DONNEES.parent)),
         "instantane": instantane,
         "statut": "conserve" if conserve else enregistrement["statut"],
         "calendrier": calendrier,
@@ -207,7 +208,7 @@ def _ecrire_instantane_si_necessaire(jour, observation, enregistrement):
     chemin.write_text(
         json.dumps(instantane_totaux(observation), ensure_ascii=False, sort_keys=True) + "\n"
     )
-    return str(chemin.relative_to(RACINE))
+    return str(chemin.relative_to(DONNEES.parent))
 
 
 def _diffusion(ans):

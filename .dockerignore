@@ -1,0 +1,8 @@
+.git
+.cache
+.venv
+.env
+data
+web/dsfr
+web/data
+**/__pycache__

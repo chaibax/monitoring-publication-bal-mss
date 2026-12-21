@@ -1,6 +1,7 @@
 """Obtenir le jeton du compte robot Tchap et le poser dans le dépôt.
 
-    python3 .github/tchap-jeton.py
+    python3 .github/tchap-jeton.py               # secret du dépôt GitHub
+    python3 .github/tchap-jeton.py --ssh HOTE    # fichier secret du serveur
 
 À lancer soi-même, dans un terminal, une fois (et à nouveau si la vigie ouvre
 un ticket `panne-tchap` pour jeton invalide). Le mot de passe est saisi sans
@@ -32,6 +33,7 @@ import urllib.parse
 import urllib.request
 
 DEPOT = "chaibax/monitoring-publication-bal-mss"
+FICHIER_SERVEUR = "/srv/bal-mss/secrets/tchap-jeton"
 ANNUAIRE = "https://matrix.agent.dinum.tchap.gouv.fr/_matrix/identity/api/v1/info"
 
 
@@ -82,6 +84,11 @@ def _connexion(serveur, identifiant, mot_de_passe):
 
 
 def main():
+    hote = None
+    if sys.argv[1:2] == ["--ssh"] and len(sys.argv) == 3:
+        hote = sys.argv[2]
+    elif len(sys.argv) > 1:
+        sys.exit("usage : tchap-jeton.py [--ssh HOTE]")
     sys.stderr.write("Adresse e-mail du compte robot Tchap : ")
     sys.stderr.flush()
     adresse = sys.stdin.readline().strip()
@@ -116,6 +123,13 @@ def main():
         except RefusTchap as refus:
             sys.exit(f"Refus de Tchap ({refus})")
     del mot_de_passe
+
+    if hote:
+        subprocess.run(
+            ["ssh", hote, f"umask 077 && cat > {FICHIER_SERVEUR} && chown 1000:1000 {FICHIER_SERVEUR}"],
+            input=session["access_token"].encode(), check=True)
+        print(f"Fait : {session['user_id']} connecté, jeton posé sur {hote}.", file=sys.stderr)
+        return
 
     subprocess.run(["gh", "secret", "set", "TCHAP_ACCESS_TOKEN", "--repo", DEPOT],
                    input=session["access_token"].encode(), check=True)
