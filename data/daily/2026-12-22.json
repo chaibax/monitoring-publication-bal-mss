@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-22",
+ "diffusion": {
+  "delai_secondes": 173,
+  "depose_le": "2026-12-22T01:48:53.962000+00:00",
+  "empreinte_miroir": "aca297ec7f1d47479e871466331d53bfe94149b4",
+  "genere_le": "2026-12-22T02:46:00",
+  "mesure": true
+ },
+ "domaines": {},
+ "fetched_at": "2026-12-22T10:01:27+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 570053,
+ "modifications": null,
+ "national": {
+  "creations": 0,
+  "suppressions": 0,
+  "total_bal": 569841
+ },
+ "par_type": {
+  "ORG": 94725,
+  "PER": 475116
+ },
+ "source_fingerprint": "c8b699508a79183c7d0b5472c37cfd99f08f0965e83cd20d07daaa58ab9227f4",
+ "source_timestamp": "2026-12-22T02:46:00",
+ "statut": "nominal"
+}
