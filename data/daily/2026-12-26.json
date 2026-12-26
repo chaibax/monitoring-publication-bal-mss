@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-26",
+ "diffusion": {
+  "delai_secondes": 172,
+  "depose_le": "2026-12-26T03:38:52.042000+00:00",
+  "empreinte_miroir": "78a48e9a0ff74943d1c0f292c87d58a9bccd78b5",
+  "genere_le": "2026-12-26T04:36:00",
+  "mesure": true
+ },
+ "domaines": {
+  "admr04.mssante.fr": [
+   6,
+   6,
+   0
+  ],
+  "ahbretagne.mssante.fr": [
+   147,
+   0,
+   4
+  ],
+  "ahnac.mssante.fr": [
+   641,
+   1,
+   0
+  ],
+  "ahs-sarthe.mssante.fr": [
+   103,
+   0,
+   1
+  ],
+  "aphp.mssante.fr": [
+   12610,
+   1,
+   0
+  ],
+  "armorsante.mssante.fr": [
+   1107,
+   2,
+   2
+  ],
+  "ch-avranches-granville.mssante.fr": [
+   385,
+   1,
+   0
+  ],
+  "ch-beauvais.mssante.fr": [
+   819,
+   1,
+   0
+  ],
+  "ch-cholet.mssante.fr": [
+   593,
+   3,
+   0
+  ],
+  "ch-lens.mssante.fr": [
+   415,
+   3,
+   0
+  ],
+  "ch-stlo.mssante.fr": [
+   566,
+   1,
+   0
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5250,
+   4,
+   18
+  ],
+  "chu-bordeaux.mssante.fr": [
+   2913,
+   1,
+   1
+  ],
+  "chu-dijon.mssante.fr": [
+   3025,
+   0,
+   1
+  ],
+  "chu-martinique.mssante.fr": [
+   882,
+   1,
+   0
+  ],
+  "chu-rouen.mssante.fr": [
+   1854,
+   1,
+   0
+  ],
+  "chu-toulouse.mssante.fr": [
+   8590,
+   2,
+   0
+  ],
+  "diaverum.mssante.fr": [
+   99,
+   0,
+   1
+  ],
+  "emeis.mssante.fr": [
+   3201,
+   0,
+   1
+  ],
+  "esantepdl.mssante.fr": [
+   2258,
+   2,
+   1
+  ],
+  "falep.mssante.fr": [
+   24,
+   1,
+   0
+  ],
+  "fsef.mssante.fr": [
+   327,
+   0,
+   1
+  ],
+  "gh-artoisternois.mssante.fr": [
+   483,
+   1,
+   0
+  ],
+  "infirmier.mssante.fr": [
+   17684,
+   29,
+   59
+  ],
+  "inicea.mssante.fr": [
+   1293,
+   0,
+   1
+  ],
+  "ipc-unicancer.mssante.fr": [
+   305,
+   1,
+   0
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   9043,
+   23,
+   34
+  ],
+  "medecin.mssante.fr": [
+   67037,
+   28,
+   46
+  ],
+  "o-lambret.mssante.fr": [
+   617,
+   33,
+   0
+  ],
+  "org.oc.mssante.fr": [
+   99,
+   1,
+   0
+  ],
+  "orthophoniste.mssante.fr": [
+   9610,
+   11,
+   30
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1337,
+   2,
+   4
+  ],
+  "pharmacien.mssante.fr": [
+   7702,
+   13,
+   22
+  ],
+  "pro.mssante.fr": [
+   27437,
+   25,
+   65
+  ],
+  "psychologue.oc.mssante.fr": [
+   381,
+   1,
+   0
+  ],
+  "sage-femme.mssante.fr": [
+   5901,
+   2,
+   2
+  ],
+  "smr-chenaie.mssante.fr": [
+   1,
+   1,
+   0
+  ],
+  "sosan.mssante.fr": [
+   115,
+   0,
+   1
+  ]
+ },
+ "fetched_at": "2026-12-26T09:45:02+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 571267,
+ "modifications": null,
+ "national": {
+  "creations": 202,
+  "suppressions": 295,
+  "total_bal": 571054
+ },
+ "par_type": {
+  "ORG": 94887,
+  "PER": 476167
+ },
+ "source_fingerprint": "21e50caa903349d717420279a28578193c2446bcc9bdb0928cfc79765a011ece",
+ "source_timestamp": "2026-12-26T04:36:00",
+ "statut": "nominal"
+}
