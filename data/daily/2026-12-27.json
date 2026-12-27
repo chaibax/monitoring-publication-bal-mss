@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-27",
+ "diffusion": {
+  "delai_secondes": 155,
+  "depose_le": "2026-12-27T03:42:35.683000+00:00",
+  "empreinte_miroir": "5cd2296e8b5f4b1170dd9428e4c83c515f842234",
+  "genere_le": "2026-12-27T04:40:00",
+  "mesure": true
+ },
+ "domaines": {
+  "aura.mssante.fr": [
+   64020,
+   0,
+   1
+  ],
+  "ch-cholet.mssante.fr": [
+   592,
+   0,
+   1
+  ],
+  "ch-epernay.mssante.fr": [
+   196,
+   0,
+   1
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5230,
+   0,
+   20
+  ],
+  "chu-bordeaux.mssante.fr": [
+   2914,
+   1,
+   0
+  ],
+  "chu-rouen.mssante.fr": [
+   1855,
+   1,
+   0
+  ],
+  "esantepdl.mssante.fr": [
+   2253,
+   0,
+   5
+  ],
+  "hopitalevron.mssante.fr": [
+   8,
+   0,
+   1
+  ],
+  "infirmier.mssante.fr": [
+   17658,
+   19,
+   45
+  ],
+  "interop-mssante.apicrypt.org": [
+   24027,
+   2,
+   0
+  ],
+  "lifen.mssante.fr": [
+   12198,
+   6,
+   35
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   9013,
+   9,
+   39
+  ],
+  "medecin.mssante.fr": [
+   66983,
+   7,
+   61
+  ],
+  "na.mssante.fr": [
+   3729,
+   0,
+   1
+  ],
+  "orsac-montfleuri.mssante.fr": [
+   29,
+   0,
+   1
+  ],
+  "orthophoniste.mssante.fr": [
+   9586,
+   3,
+   27
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1334,
+   0,
+   3
+  ],
+  "pharmacien.mssante.fr": [
+   7688,
+   3,
+   17
+  ],
+  "prevaly.mssante.fr": [
+   160,
+   0,
+   1
+  ],
+  "pro.mssante.fr": [
+   27373,
+   14,
+   78
+  ],
+  "sage-femme.mssante.fr": [
+   5902,
+   3,
+   2
+  ]
+ },
+ "fetched_at": "2026-12-27T10:04:26+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 570994,
+ "modifications": null,
+ "national": {
+  "creations": 68,
+  "suppressions": 339,
+  "total_bal": 570783
+ },
+ "par_type": {
+  "ORG": 94880,
+  "PER": 475903
+ },
+ "source_fingerprint": "b9f4aef100f546e8ca4f9b7f42073735ecfbd9989da2c77f91912f76c510888d",
+ "source_timestamp": "2026-12-27T04:40:00",
+ "statut": "nominal"
+}
