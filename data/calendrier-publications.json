@@ -1,10 +1,10 @@
 {
  "source": "https://www.data.gouv.fr/api/1/activity/ — dépôts du jeu annuaire-sante-extraction-des-bal-mssante",
  "portee": "couche 0 uniquement : présence ou absence de publication, sans volume ni ventilation par domaine",
- "reconstitue_le": "2026-12-30",
+ "reconstitue_le": "2026-12-31",
  "premier_jour": "2025-10-29",
- "dernier_jour": "2026-12-30",
- "jours_publies": 405,
+ "dernier_jour": "2026-12-31",
+ "jours_publies": 406,
  "interruptions": [
   {
    "debut": "2026-04-29",
@@ -457,6 +457,7 @@
   "2026-12-27": "2026-12-27T03:42:35.715000+00:00",
   "2026-12-28": "2026-12-28T03:39:15.688000+00:00",
   "2026-12-29": "2026-12-29T03:49:39.342000+00:00",
-  "2026-12-30": "2026-12-30T03:41:19.840000+00:00"
+  "2026-12-30": "2026-12-30T03:41:19.840000+00:00",
+  "2026-12-31": "2026-12-31T03:43:21.410000+00:00"
  }
 }

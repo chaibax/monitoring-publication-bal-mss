@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-31",
+ "diffusion": {
+  "delai_secondes": 141,
+  "depose_le": "2026-12-31T03:43:21.387000+00:00",
+  "empreinte_miroir": "f41359a9ab88e654cee3e9cc75b9be549b10a40f",
+  "genere_le": "2026-12-31T04:41:00",
+  "mesure": true
+ },
+ "domaines": {
+  "admr38.aura.mssante.fr": [
+   49,
+   2,
+   0
+  ],
+  "anefcantal.aura.mssante.fr": [
+   7,
+   7,
+   0
+  ],
+  "apfpaca.mssante.fr": [
+   75,
+   2,
+   0
+  ],
+  "armorsante.mssante.fr": [
+   1103,
+   0,
+   1
+  ],
+  "atir.mssante.fr": [
+   44,
+   0,
+   1
+  ],
+  "aura.mssante.fr": [
+   64046,
+   35,
+   32
+  ],
+  "avodd.mssante.fr": [
+   19,
+   0,
+   1
+  ],
+  "axigatelink.mssante.fr": [
+   855,
+   1,
+   0
+  ],
+  "cgfl.mssante.fr": [
+   203,
+   0,
+   1
+  ],
+  "cgm.mssante.fr": [
+   13053,
+   1,
+   2
+  ],
+  "ch-allauch.mssante.fr": [
+   13,
+   2,
+   0
+  ],
+  "ch-belley.aura.mssante.fr": [
+   70,
+   0,
+   1
+  ],
+  "ch-denain.mssante.fr": [
+   301,
+   1,
+   0
+  ],
+  "ch-dieppe.mssante.fr": [
+   278,
+   1,
+   0
+  ],
+  "ch-erdreloire.mssante.fr": [
+   138,
+   1,
+   0
+  ],
+  "ch-jonzac.mssante.fr": [
+   221,
+   1,
+   0
+  ],
+  "ch-marchant.mssante.fr": [
+   151,
+   5,
+   0
+  ],
+  "ch-narbonne.mssante.fr": [
+   99,
+   1,
+   0
+  ],
+  "ch-remiremont.mssante.fr": [
+   81,
+   1,
+   0
+  ],
+  "ch-saintnazaire.mssante.fr": [
+   625,
+   4,
+   2
+  ],
+  "ch-saumur.mssante.fr": [
+   226,
+   1,
+   0
+  ],
+  "ch-stlo.mssante.fr": [
+   563,
+   0,
+   2
+  ],
+  "ch-thiers.aura.mssante.fr": [
+   139,
+   1,
+   0
+  ],
+  "ch-villefranche-rouergue.mssante.fr": [
+   35,
+   1,
+   0
+  ],
+  "chai.aura.mssante.fr": [
+   469,
+   0,
+   1
+  ],
+  "chba.mssante.fr": [
+   866,
+   0,
+   1
+  ],
+  "chi-hmv.mssante.fr": [
+   109,
+   2,
+   0
+  ],
+  "chirurgien-dentiste.mssante.fr": [
+   5220,
+   12,
+   5
+  ],
+  "chiv.mssante.fr": [
+   289,
+   1,
+   0
+  ],
+  "chorus.mssante.fr": [
+   940,
+   1,
+   1
+  ],
+  "chpo.aura.mssante.fr": [
+   500,
+   0,
+   1
+  ],
+  "chru-nancy.mssante.fr": [
+   2025,
+   2,
+   0
+  ],
+  "chu-angers.mssante.fr": [
+   2256,
+   0,
+   1
+  ],
+  "chu-clermontferrand.aura.mssante.fr": [
+   1268,
+   0,
+   1
+  ],
+  "chu-lyon.aura.mssante.fr": [
+   6835,
+   4,
+   3
+  ],
+  "chu-montpellier.mssante.fr": [
+   1254,
+   1,
+   0
+  ],
+  "chu-nantes.mssante.fr": [
+   4019,
+   1,
+   0
+  ],
+  "chu-nimes.mssante.fr": [
+   1345,
+   18,
+   0
+  ],
+  "chu-rouen.mssante.fr": [
+   1860,
+   2,
+   0
+  ],
+  "chu-toulouse.mssante.fr": [
+   8586,
+   5,
+   0
+  ],
+  "clinique-aufrery.mssante.fr": [
+   47,
+   1,
+   0
+  ],
+  "cliniquecstm.mssante.fr": [
+   3,
+   3,
+   0
+  ],
+  "cognacq-jay.mssante.fr": [
+   85,
+   1,
+   0
+  ],
+  "croix-rouge.mssante.fr": [
+   768,
+   5,
+   0
+  ],
+  "csvp.aura.mssante.fr": [
+   91,
+   1,
+   0
+  ],
+  "cvl.mssante.fr": [
+   1594,
+   0,
+   1
+  ],
+  "dac31.mssante.fr": [
+   21,
+   1,
+   0
+  ],
+  "dac54.mssante.fr": [
+   51,
+   0,
+   2
+  ],
+  "efs.mssante.fr": [
+   662,
+   0,
+   1
+  ],
+  "emeis.mssante.fr": [
+   3207,
+   7,
+   2
+  ],
+  "enovacom.mssante.fr": [
+   215,
+   0,
+   1
+  ],
+  "esantepdl.mssante.fr": [
+   2254,
+   7,
+   5
+  ],
+  "fboissel.aura.mssante.fr": [
+   33,
+   1,
+   0
+  ],
+  "ghba.mssante.fr": [
+   1321,
+   0,
+   1
+  ],
+  "ghicl.mssante.fr": [
+   703,
+   0,
+   1
+  ],
+  "ght-atlantique17.mssante.fr": [
+   752,
+   0,
+   1
+  ],
+  "ght974.mssante.fr": [
+   846,
+   1,
+   1
+  ],
+  "hno.mssante.fr": [
+   760,
+   0,
+   1
+  ],
+  "hopital-lecorbusier.aura.mssante.fr": [
+   281,
+   3,
+   0
+  ],
+  "hopitalnordouest.aura.mssante.fr": [
+   416,
+   0,
+   2
+  ],
+  "icm46.mssante.fr": [
+   72,
+   1,
+   0
+  ],
+  "icp.aura.mssante.fr": [
+   519,
+   4,
+   0
+  ],
+  "imalo.mssante.fr": [
+   34,
+   4,
+   0
+  ],
+  "infirmier.mssante.fr": [
+   17733,
+   71,
+   26
+  ],
+  "infirmier.oc.mssante.fr": [
+   2281,
+   2,
+   0
+  ],
+  "inoviegroup.mssante.fr": [
+   952,
+   0,
+   1
+  ],
+  "interop-mssante.apicrypt.org": [
+   24010,
+   2,
+   40
+  ],
+  "laposte.mssante.fr": [
+   599,
+   1,
+   0
+  ],
+  "lgpi.mssante.fr": [
+   3882,
+   4,
+   17
+  ],
+  "lifen.mssante.fr": [
+   12124,
+   9,
+   46
+  ],
+  "masseur-kinesitherapeute.mssante.fr": [
+   9056,
+   46,
+   8
+  ],
+  "medecin.mssante.fr": [
+   67072,
+   91,
+   26
+  ],
+  "medecin.oc.mssante.fr": [
+   4818,
+   1,
+   0
+  ],
+  "medipath.mssante.fr": [
+   60,
+   14,
+   0
+  ],
+  "medipole-de-savoie.aura.mssante.fr": [
+   100,
+   1,
+   0
+  ],
+  "na.mssante.fr": [
+   2208,
+   2,
+   4
+  ],
+  "natecia.aura.mssante.fr": [
+   70,
+   1,
+   0
+  ],
+  "org.oc.mssante.fr": [
+   97,
+   1,
+   2
+  ],
+  "orthophoniste.mssante.fr": [
+   9575,
+   27,
+   6
+  ],
+  "pedicure-podologue.mssante.fr": [
+   1337,
+   7,
+   1
+  ],
+  "pharmacie-corse.mssante.fr": [
+   41,
+   0,
+   2
+  ],
+  "pharmacie-martinique.mssante.fr": [
+   11,
+   0,
+   1
+  ],
+  "pharmacie-normandie.mssante.fr": [
+   348,
+   0,
+   1
+  ],
+  "pharmacie-paca.mssante.fr": [
+   1363,
+   1,
+   1
+  ],
+  "pharmacie.hdf.mssante.fr": [
+   481,
+   0,
+   1
+  ],
+  "pharmaciedespalmiersajaccio.mssante.fr": [
+   0,
+   0,
+   1
+  ],
+  "pharmacien.mssante.fr": [
+   7663,
+   16,
+   31
+  ],
+  "pharmacien.oc.mssante.fr": [
+   2080,
+   2,
+   9
+  ],
+  "pharmacrypt.mssante.fr": [
+   453,
+   0,
+   2
+  ],
+  "pro.mssante.fr": [
+   27442,
+   89,
+   18
+  ],
+  "pro.oc.mssante.fr": [
+   1425,
+   1,
+   0
+  ],
+  "ramsaysante.mssante.fr": [
+   1033,
+   2,
+   1
+  ],
+  "sage-femme.mssante.fr": [
+   5913,
+   4,
+   1
+  ],
+  "ssa.mssante.fr": [
+   5572,
+   1,
+   3
+  ],
+  "ugecam-alsace.mssante.fr": [
+   128,
+   1,
+   0
+  ]
+ },
+ "fetched_at": "2026-12-31T10:37:38+00:00",
+ "lignes_ignorees": 0,
+ "lignes_lues": 567513,
+ "modifications": null,
+ "national": {
+  "creations": 554,
+  "suppressions": 325,
+  "total_bal": 567302
+ },
+ "par_type": {
+  "ORG": 93102,
+  "PER": 474200
+ },
+ "source_fingerprint": "bdbccf9768d74139038a14be96c5b617c7cf58767b5ca3a7ecda8f73899e4772",
+ "source_timestamp": "2026-12-31T04:41:00",
+ "statut": "nominal"
+}
